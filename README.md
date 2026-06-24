@@ -1,0 +1,1 @@
+# maya_tool_asset_validator
