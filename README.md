@@ -2,6 +2,10 @@
 
 A lightweight Maya Python tool designed to scan scenes for common asset issues and support production-style validation workflows.
 
+## Demo
+
+![Maya Scene Validator Tool](maya_scene_validator_demo.gif)
+
 ## Overview
 This tool was developed as part of my transition into Technical Art and automation-focused development. It demonstrates Python scripting within Maya and reflects production pipeline thinking used in VFX and animation environments.
 
@@ -17,7 +21,7 @@ This tool was developed as part of my transition into Technical Art and automati
 ## Tech Used
 - Python
 - Maya `cmds`
-- UI tools (textScrollList, buttons, callbacks)
+- UI tools (cmds textScrollList, buttons, callbacks)
 
 ## Purpose
 Built to simulate real-world asset validation tools used in production pipelines, with a focus on improving workflow efficiency and identifying asset issues early in a scene.
